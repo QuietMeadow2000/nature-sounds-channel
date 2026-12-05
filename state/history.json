@@ -5461,5 +5461,62 @@
     "publish_mode": "api",
     "privacy": "public",
     "uploaded_at": "2026-12-04T11:53:11+00:00"
+  },
+  {
+    "date": "2026-12-05",
+    "channel": "main",
+    "theme": "ocean_waves",
+    "season_hint": null,
+    "seed": 191001675693612,
+    "title": "Crystal Clear Tropical Island Shore Waves for Sleep | 3 Hours",
+    "tags": [
+      "tropical island shore waves",
+      "ocean waves",
+      "beach wave sound",
+      "shore waves",
+      "tropical beach waves",
+      "sleep sounds",
+      "relaxation",
+      "focus",
+      "background sounds",
+      "sleep aid",
+      "study ambience",
+      "3 hour ocean",
+      "quiet nature"
+    ],
+    "metadata_by": "openai/gpt-oss-120b",
+    "audio": {
+      "layers": [
+        {
+          "role": "main",
+          "match": "waves",
+          "source": "waves__freesound_451743.mp3",
+          "unit_len": 445.033,
+          "gain": 1.0287,
+          "offset": 0.0,
+          "normalize_db": 13.78
+        }
+      ],
+      "crossfade_sec": 5.0,
+      "edge_trim_sec": 10.0,
+      "target_lufs": -18.0,
+      "mix_correction_db": 0.77,
+      "duration_sec": 10800.0,
+      "seam_check_sec": 445.033
+    },
+    "video": {
+      "visual_kind": "clip",
+      "visual_source": "pexels:11388094",
+      "unit_len_sec": 28.92,
+      "size_mb": 8590.2,
+      "variants": 12,
+      "encoded_sec": 347.0,
+      "repeats": 374
+    },
+    "video_id": "P3OpofHpKwk",
+    "category_id": "22",
+    "publish_mode": "api",
+    "privacy": "public",
+    "uploaded_at": "2026-12-05T05:52:35+00:00"
   }
 ]
