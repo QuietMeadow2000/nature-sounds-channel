@@ -5518,5 +5518,70 @@
     "publish_mode": "api",
     "privacy": "public",
     "uploaded_at": "2026-12-05T05:52:35+00:00"
+  },
+  {
+    "date": "2026-12-06",
+    "channel": "main",
+    "theme": "night_crickets",
+    "season_hint": null,
+    "seed": 225247568344202,
+    "title": "Coastal Mexican Night Crickets for Sleep | 3 Hours",
+    "tags": [
+      "mexican coast crickets",
+      "night crickets",
+      "coastal crickets",
+      "cricket chorus",
+      "sleep sounds",
+      "relaxing sounds",
+      "focus background",
+      "meditation audio",
+      "ambient nature",
+      "3 hour crickets",
+      "night nature sounds",
+      "quiet meadow"
+    ],
+    "metadata_by": "openai/gpt-oss-120b",
+    "audio": {
+      "layers": [
+        {
+          "role": "main",
+          "match": "crickets",
+          "source": "crickets__freesound_479041.flac",
+          "unit_len": 500.781,
+          "gain": 1.0993,
+          "offset": 0.0,
+          "normalize_db": -3.43
+        },
+        {
+          "role": "layer",
+          "match": "night_wind",
+          "source": "night_wind__freesound_670307.flac",
+          "unit_len": 309.113,
+          "gain": 0.1563,
+          "offset": 66.079,
+          "normalize_db": 6.03
+        }
+      ],
+      "crossfade_sec": 5.0,
+      "edge_trim_sec": 10.0,
+      "target_lufs": -18.0,
+      "mix_correction_db": -0.46,
+      "duration_sec": 10800.0,
+      "seam_check_sec": 500.781
+    },
+    "video": {
+      "visual_kind": "clip",
+      "visual_source": "pexels:19078140",
+      "unit_len_sec": 34.58,
+      "size_mb": 2562.4,
+      "variants": 12,
+      "encoded_sec": 415.0,
+      "repeats": 313
+    },
+    "video_id": "azOrrWSMTNg",
+    "category_id": "10",
+    "publish_mode": "api",
+    "privacy": "public",
+    "uploaded_at": "2026-12-06T05:29:12+00:00"
   }
 ]
