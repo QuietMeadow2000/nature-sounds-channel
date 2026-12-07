@@ -5583,5 +5583,77 @@
     "publish_mode": "api",
     "privacy": "public",
     "uploaded_at": "2026-12-06T05:29:12+00:00"
+  },
+  {
+    "date": "2026-12-07",
+    "channel": "main",
+    "theme": "rain",
+    "season_hint": null,
+    "seed": 15304020823508,
+    "title": "Heavy Rain in Open Countryside for Sleep | 3 Hours",
+    "tags": [
+      "rain sounds",
+      "sleep sounds",
+      "relaxing sounds",
+      "nature sounds",
+      "white noise",
+      "study music",
+      "focus sounds",
+      "ambient sounds",
+      "3 hours",
+      "calm"
+    ],
+    "metadata_by": "fallback_template",
+    "audio": {
+      "layers": [
+        {
+          "role": "main",
+          "match": "rain",
+          "source": "rain__freesound_200270.flac",
+          "unit_len": 375.0,
+          "gain": 1.0786,
+          "offset": 0.0,
+          "normalize_db": 15.84
+        },
+        {
+          "role": "layer",
+          "match": "distant_thunder",
+          "source": "distant_thunder__freesound_361401.flac",
+          "unit_len": 402.342,
+          "gain": 0.2146,
+          "offset": 327.109,
+          "normalize_db": 23.05
+        },
+        {
+          "role": "layer",
+          "match": "light_wind",
+          "source": "light_wind__freesound_670307.flac",
+          "unit_len": 309.113,
+          "gain": 0.098,
+          "offset": 116.549,
+          "normalize_db": 6.03
+        }
+      ],
+      "crossfade_sec": 5.0,
+      "edge_trim_sec": 10.0,
+      "target_lufs": -18.0,
+      "mix_correction_db": 0.58,
+      "duration_sec": 10800.0,
+      "seam_check_sec": 375.0
+    },
+    "video": {
+      "visual_kind": "clip",
+      "visual_source": "pexels:15419572",
+      "unit_len_sec": 28.96,
+      "size_mb": 5939.2,
+      "variants": 12,
+      "encoded_sec": 347.5,
+      "repeats": 373
+    },
+    "video_id": "StwosrBHRlo",
+    "category_id": "22",
+    "publish_mode": "api",
+    "privacy": "public",
+    "uploaded_at": "2026-12-07T04:49:13+00:00"
   }
 ]
