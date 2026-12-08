@@ -5655,5 +5655,61 @@
     "publish_mode": "api",
     "privacy": "public",
     "uploaded_at": "2026-12-07T04:49:13+00:00"
+  },
+  {
+    "date": "2026-12-08",
+    "channel": "main",
+    "theme": "fireplace",
+    "season_hint": "winter fireplace, snowfall night, cold wind outside",
+    "seed": 184184050969931,
+    "title": "Stone Fireplace Crackling for Sleep | 3 Hours",
+    "tags": [
+      "stone fireplace",
+      "fireplace crackling",
+      "fireplace sounds",
+      "cozy fireplace",
+      "winter fireplace",
+      "fireplace for sleep",
+      "sleep sounds",
+      "relaxing ambience",
+      "ambient noise",
+      "background sounds",
+      "3 hour fireplace",
+      "study music"
+    ],
+    "metadata_by": "openai/gpt-oss-120b",
+    "audio": {
+      "layers": [
+        {
+          "role": "main",
+          "match": "fireplace",
+          "source": "fireplace__freesound_496130.flac",
+          "unit_len": 344.5,
+          "gain": 0.9217,
+          "offset": 0.0,
+          "normalize_db": 15.06
+        }
+      ],
+      "crossfade_sec": 5.0,
+      "edge_trim_sec": 10.0,
+      "target_lufs": -18.0,
+      "mix_correction_db": 1.71,
+      "duration_sec": 10800.0,
+      "seam_check_sec": 344.5
+    },
+    "video": {
+      "visual_kind": "clip",
+      "visual_source": "pexels:29185898",
+      "unit_len_sec": 12.29,
+      "size_mb": 8854.6,
+      "variants": 12,
+      "encoded_sec": 147.5,
+      "repeats": 879
+    },
+    "video_id": "P6xNJ7lcRso",
+    "category_id": "10",
+    "publish_mode": "api",
+    "privacy": "public",
+    "uploaded_at": "2026-12-08T09:14:50+00:00"
   }
 ]
