@@ -5849,5 +5849,68 @@
     "publish_mode": "api",
     "privacy": "public",
     "uploaded_at": "2026-12-10T11:45:59+00:00"
+  },
+  {
+    "date": "2026-12-11",
+    "channel": "main",
+    "theme": "forest_birds",
+    "season_hint": null,
+    "seed": 148565562296019,
+    "title": "Birdsong on Amazon Riverbank at Dawn for Focus | 3 Hours",
+    "tags": [
+      "amazon riverbank birds",
+      "amazon dawn birds",
+      "forest birds morning",
+      "birdsong riverbank",
+      "nature sounds focus",
+      "sleep sounds",
+      "study background",
+      "meditation ambience",
+      "3 hour nature",
+      "3 hour focus"
+    ],
+    "metadata_by": "openai/gpt-oss-120b",
+    "audio": {
+      "layers": [
+        {
+          "role": "main",
+          "match": "birdsong",
+          "source": "birdsong__freesound_674085.flac",
+          "unit_len": 276.0,
+          "gain": 1.0957,
+          "offset": 0.0,
+          "normalize_db": 10.05
+        },
+        {
+          "role": "layer",
+          "match": "leaves_wind",
+          "source": "leaves_wind__freesound_670307.flac",
+          "unit_len": 309.113,
+          "gain": 0.1985,
+          "offset": 64.392,
+          "normalize_db": 6.03
+        }
+      ],
+      "crossfade_sec": 5.0,
+      "edge_trim_sec": 10.0,
+      "target_lufs": -18.0,
+      "mix_correction_db": -0.89,
+      "duration_sec": 10800.0,
+      "seam_check_sec": 276.0
+    },
+    "video": {
+      "visual_kind": "clip",
+      "visual_source": "pexels:31807943",
+      "unit_len_sec": 18.42,
+      "size_mb": 8655.0,
+      "variants": 12,
+      "encoded_sec": 221.0,
+      "repeats": 587
+    },
+    "video_id": "XNo-061LR1s",
+    "category_id": "22",
+    "publish_mode": "api",
+    "privacy": "public",
+    "uploaded_at": "2026-12-11T13:19:02+00:00"
   }
 ]
