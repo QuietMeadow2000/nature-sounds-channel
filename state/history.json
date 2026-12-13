@@ -5968,5 +5968,70 @@
     "publish_mode": "api",
     "privacy": "public",
     "uploaded_at": "2026-12-12T13:55:35+00:00"
+  },
+  {
+    "date": "2026-12-13",
+    "channel": "main",
+    "theme": "night_crickets",
+    "season_hint": null,
+    "seed": 31915913598485,
+    "title": "Warm Mexican Night Crickets by the Sea for Sleep | 3 Hours",
+    "tags": [
+      "mexican night crickets",
+      "coastal night crickets",
+      "night crickets",
+      "cricket chorus",
+      "warm night crickets",
+      "3 hour crickets",
+      "sleep sounds",
+      "relaxation audio",
+      "ambient nature",
+      "background noise",
+      "nature sounds",
+      "deep sleep"
+    ],
+    "metadata_by": "openai/gpt-oss-120b",
+    "audio": {
+      "layers": [
+        {
+          "role": "main",
+          "match": "crickets",
+          "source": "crickets__freesound_479041.flac",
+          "unit_len": 500.781,
+          "gain": 0.9284,
+          "offset": 0.0,
+          "normalize_db": -3.43
+        },
+        {
+          "role": "layer",
+          "match": "night_wind",
+          "source": "night_wind__freesound_670307.flac",
+          "unit_len": 309.113,
+          "gain": 0.1417,
+          "offset": 249.88,
+          "normalize_db": 6.03
+        }
+      ],
+      "crossfade_sec": 5.0,
+      "edge_trim_sec": 10.0,
+      "target_lufs": -18.0,
+      "mix_correction_db": 0.95,
+      "duration_sec": 10800.0,
+      "seam_check_sec": 500.781
+    },
+    "video": {
+      "visual_kind": "clip",
+      "visual_source": "pexels:4026474",
+      "unit_len_sec": 11.0,
+      "size_mb": 7338.1,
+      "variants": 12,
+      "encoded_sec": 132.0,
+      "repeats": 982
+    },
+    "video_id": "n5Br-pFywww",
+    "category_id": "22",
+    "publish_mode": "api",
+    "privacy": "public",
+    "uploaded_at": "2026-12-13T11:39:29+00:00"
   }
 ]
