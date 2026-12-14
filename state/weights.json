@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "window_days": 28,
-  "videos_measured": 17,
+  "videos_measured": 38,
   "weights": {
-    "rain": 0.125,
-    "ocean_waves": 0.125,
-    "forest_birds": 0.125,
-    "stream": 0.125,
-    "thunderstorm": 0.125,
-    "wind": 0.125,
-    "fireplace": 0.125,
-    "night_crickets": 0.125
+    "rain": 0.2344,
+    "ocean_waves": 0.1899,
+    "forest_birds": 0.2933,
+    "stream": 0.0434,
+    "thunderstorm": 0.0434,
+    "wind": 0.1086,
+    "fireplace": 0.0434,
+    "night_crickets": 0.0434
   }
 }
