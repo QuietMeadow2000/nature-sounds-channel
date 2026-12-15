@@ -6105,5 +6105,61 @@
     "publish_mode": "api",
     "privacy": "public",
     "uploaded_at": "2026-12-14T11:56:07+00:00"
+  },
+  {
+    "date": "2026-12-15",
+    "channel": "main",
+    "theme": "fireplace",
+    "season_hint": "winter fireplace, snowfall night, cold wind outside",
+    "seed": 158005714663706,
+    "title": "Indoor Stone Fireplace Burning for Sleep | 3 Hours",
+    "tags": [
+      "stone fireplace",
+      "indoor fireplace",
+      "fireplace sounds",
+      "fireplace crackle",
+      "fireplace for sleep",
+      "fireplace ambient",
+      "sleep sounds",
+      "relaxation audio",
+      "focus music",
+      "3 hour fireplace",
+      "cozy background",
+      "nighttime ambience"
+    ],
+    "metadata_by": "openai/gpt-oss-120b",
+    "audio": {
+      "layers": [
+        {
+          "role": "main",
+          "match": "fireplace",
+          "source": "fireplace__freesound_496130.flac",
+          "unit_len": 344.5,
+          "gain": 1.0019,
+          "offset": 0.0,
+          "normalize_db": 15.06
+        }
+      ],
+      "crossfade_sec": 5.0,
+      "edge_trim_sec": 10.0,
+      "target_lufs": -18.0,
+      "mix_correction_db": 1.02,
+      "duration_sec": 10800.0,
+      "seam_check_sec": 344.5
+    },
+    "video": {
+      "visual_kind": "clip",
+      "visual_source": "pexels:29648828",
+      "unit_len_sec": 8.5,
+      "size_mb": 3340.3,
+      "variants": 12,
+      "encoded_sec": 102.0,
+      "repeats": 1271
+    },
+    "video_id": "a2i82XI5dYc",
+    "category_id": "22",
+    "publish_mode": "api",
+    "privacy": "public",
+    "uploaded_at": "2026-12-15T17:35:53+00:00"
   }
 ]
