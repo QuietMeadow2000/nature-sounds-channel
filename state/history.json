@@ -6235,5 +6235,70 @@
     "publish_mode": "api",
     "privacy": "public",
     "uploaded_at": "2026-12-16T10:26:54+00:00"
+  },
+  {
+    "date": "2026-12-17",
+    "channel": "main",
+    "theme": "thunderstorm",
+    "season_hint": null,
+    "seed": 226884031760242,
+    "title": "Heavy Rain on a Car Roof for Deep Sleep | 3 Hours",
+    "tags": [
+      "rain on car roof",
+      "heavy rain car",
+      "rain inside car",
+      "thunderstorm rain",
+      "car rain asmr",
+      "deep sleep sounds",
+      "sleep sounds",
+      "relaxation sounds",
+      "focus sounds",
+      "3 hour rain",
+      "nature sounds",
+      "ambient rain"
+    ],
+    "metadata_by": "openai/gpt-oss-120b",
+    "audio": {
+      "layers": [
+        {
+          "role": "main",
+          "match": "heavy_rain",
+          "source": "heavy_rain__freesound_522901.flac",
+          "unit_len": 575.0,
+          "gain": 0.9798,
+          "offset": 0.0,
+          "normalize_db": 8.58
+        },
+        {
+          "role": "layer",
+          "match": "thunder",
+          "source": "thunder__freesound_361401.flac",
+          "unit_len": 402.342,
+          "gain": 0.3848,
+          "offset": 237.077,
+          "normalize_db": 23.05
+        }
+      ],
+      "crossfade_sec": 5.0,
+      "edge_trim_sec": 10.0,
+      "target_lufs": -18.0,
+      "mix_correction_db": 5.17,
+      "duration_sec": 10800.0,
+      "seam_check_sec": 575.0
+    },
+    "video": {
+      "visual_kind": "clip",
+      "visual_source": "pexels:36435892",
+      "unit_len_sec": 17.5,
+      "size_mb": 4334.7,
+      "variants": 12,
+      "encoded_sec": 210.0,
+      "repeats": 618
+    },
+    "video_id": "7ZhSYPO65pM",
+    "category_id": "22",
+    "publish_mode": "api",
+    "privacy": "public",
+    "uploaded_at": "2026-12-17T03:39:03+00:00"
   }
 ]
