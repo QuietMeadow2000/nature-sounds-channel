@@ -6483,5 +6483,79 @@
     "publish_mode": "api",
     "privacy": "public",
     "uploaded_at": "2026-12-20T02:12:22+00:00"
+  },
+  {
+    "date": "2026-12-21",
+    "channel": "main",
+    "theme": "rain",
+    "season_hint": null,
+    "seed": 168153386704352,
+    "title": "Heavy Rain Across Open Countryside for Sleep | 3 Hours",
+    "tags": [
+      "heavy rain open countryside",
+      "rain in open field",
+      "distant thunder",
+      "light wind",
+      "rain sounds for sleep",
+      "rain sounds for study",
+      "relaxing rain",
+      "sleep sounds",
+      "focus sounds",
+      "3 hour rain",
+      "nature ambience",
+      "ambient rain"
+    ],
+    "metadata_by": "openai/gpt-oss-120b",
+    "audio": {
+      "layers": [
+        {
+          "role": "main",
+          "match": "rain",
+          "source": "rain__freesound_200270.flac",
+          "unit_len": 375.0,
+          "gain": 0.9922,
+          "offset": 0.0,
+          "normalize_db": 15.84
+        },
+        {
+          "role": "layer",
+          "match": "distant_thunder",
+          "source": "distant_thunder__freesound_361401.flac",
+          "unit_len": 402.342,
+          "gain": 0.2097,
+          "offset": 237.541,
+          "normalize_db": 23.05
+        },
+        {
+          "role": "layer",
+          "match": "light_wind",
+          "source": "light_wind__freesound_670307.flac",
+          "unit_len": 309.113,
+          "gain": 0.0901,
+          "offset": 191.923,
+          "normalize_db": 6.03
+        }
+      ],
+      "crossfade_sec": 5.0,
+      "edge_trim_sec": 10.0,
+      "target_lufs": -18.0,
+      "mix_correction_db": 1.18,
+      "duration_sec": 10800.0,
+      "seam_check_sec": 375.0
+    },
+    "video": {
+      "visual_kind": "clip",
+      "visual_source": "pexels:28798458",
+      "unit_len_sec": 9.5,
+      "size_mb": 3685.8,
+      "variants": 12,
+      "encoded_sec": 114.0,
+      "repeats": 1137
+    },
+    "video_id": "yMSyizjDe_4",
+    "category_id": "22",
+    "publish_mode": "api",
+    "privacy": "public",
+    "uploaded_at": "2026-12-21T03:03:52+00:00"
   }
 ]
