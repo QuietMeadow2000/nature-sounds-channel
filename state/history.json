@@ -6753,5 +6753,68 @@
     "publish_mode": "api",
     "privacy": "public",
     "uploaded_at": "2026-12-24T03:51:32+00:00"
+  },
+  {
+    "date": "2026-12-25",
+    "channel": "main",
+    "theme": "forest_birds",
+    "season_hint": null,
+    "seed": 200306907919142,
+    "title": "River Bank in the Amazon Rainforest at Dawn for Focus | 3 Hours",
+    "tags": [
+      "forest birds sounds",
+      "sleep sounds",
+      "relaxing sounds",
+      "nature sounds",
+      "white noise",
+      "study music",
+      "focus sounds",
+      "ambient sounds",
+      "3 hours",
+      "calm"
+    ],
+    "metadata_by": "fallback_template",
+    "audio": {
+      "layers": [
+        {
+          "role": "main",
+          "match": "birdsong",
+          "source": "birdsong__freesound_674085.flac",
+          "unit_len": 276.0,
+          "gain": 1.0291,
+          "offset": 0.0,
+          "normalize_db": 10.05
+        },
+        {
+          "role": "layer",
+          "match": "leaves_wind",
+          "source": "leaves_wind__freesound_670307.flac",
+          "unit_len": 309.113,
+          "gain": 0.2157,
+          "offset": 155.136,
+          "normalize_db": 6.03
+        }
+      ],
+      "crossfade_sec": 5.0,
+      "edge_trim_sec": 10.0,
+      "target_lufs": -18.0,
+      "mix_correction_db": -0.44,
+      "duration_sec": 10800.0,
+      "seam_check_sec": 276.0
+    },
+    "video": {
+      "visual_kind": "clip",
+      "visual_source": "pexels:17342975",
+      "unit_len_sec": 25.21,
+      "size_mb": 8573.0,
+      "variants": 12,
+      "encoded_sec": 302.5,
+      "repeats": 429
+    },
+    "video_id": "Hkvm8Ou721E",
+    "category_id": "22",
+    "publish_mode": "api",
+    "privacy": "public",
+    "uploaded_at": "2026-12-25T04:32:01+00:00"
   }
 ]
