@@ -6816,5 +6816,61 @@
     "publish_mode": "api",
     "privacy": "public",
     "uploaded_at": "2026-12-25T04:32:01+00:00"
+  },
+  {
+    "date": "2026-12-26",
+    "channel": "main",
+    "theme": "ocean_waves",
+    "season_hint": null,
+    "seed": 70196927675666,
+    "title": "Tropical Island Shore for Relaxation | 3 Hours",
+    "tags": [
+      "tropical island shore",
+      "ocean waves",
+      "beach wave sounds",
+      "tropical beach",
+      "relaxing ocean",
+      "sleep sounds",
+      "relaxation audio",
+      "focus background",
+      "meditation music",
+      "3 hour ocean",
+      "nature sounds",
+      "study ambience"
+    ],
+    "metadata_by": "openai/gpt-oss-120b",
+    "audio": {
+      "layers": [
+        {
+          "role": "main",
+          "match": "waves",
+          "source": "waves__freesound_451743.mp3",
+          "unit_len": 445.033,
+          "gain": 0.9718,
+          "offset": 0.0,
+          "normalize_db": 13.78
+        }
+      ],
+      "crossfade_sec": 5.0,
+      "edge_trim_sec": 10.0,
+      "target_lufs": -18.0,
+      "mix_correction_db": 1.24,
+      "duration_sec": 10800.0,
+      "seam_check_sec": 445.033
+    },
+    "video": {
+      "visual_kind": "clip",
+      "visual_source": "pexels:38408247",
+      "unit_len_sec": 14.58,
+      "size_mb": 5842.3,
+      "variants": 12,
+      "encoded_sec": 175.0,
+      "repeats": 741
+    },
+    "video_id": "bYyJTqdmzl4",
+    "category_id": "10",
+    "publish_mode": "api",
+    "privacy": "public",
+    "uploaded_at": "2026-12-26T04:38:34+00:00"
   }
 ]
