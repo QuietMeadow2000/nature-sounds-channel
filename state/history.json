@@ -7265,5 +7265,60 @@
     "publish_mode": "api",
     "privacy": "public",
     "uploaded_at": "2027-01-01T04:10:15+00:00"
+  },
+  {
+    "date": "2027-01-02",
+    "channel": "main",
+    "theme": "ocean_waves",
+    "season_hint": null,
+    "seed": 256960709466455,
+    "title": "Tropical Island Shore for Sleep | 3 Hours",
+    "tags": [
+      "tropical island shore",
+      "ocean waves",
+      "wave sounds",
+      "shore waves",
+      "sea wave ambience",
+      "sleep sounds",
+      "relaxation sounds",
+      "focus sounds",
+      "background ambience",
+      "3 hour waves",
+      "3 hour ocean"
+    ],
+    "metadata_by": "openai/gpt-oss-120b",
+    "audio": {
+      "layers": [
+        {
+          "role": "main",
+          "match": "waves",
+          "source": "waves__freesound_451743.mp3",
+          "unit_len": 445.033,
+          "gain": 0.9667,
+          "offset": 0.0,
+          "normalize_db": 13.78
+        }
+      ],
+      "crossfade_sec": 5.0,
+      "edge_trim_sec": 10.0,
+      "target_lufs": -18.0,
+      "mix_correction_db": 1.27,
+      "duration_sec": 10800.0,
+      "seam_check_sec": 445.033
+    },
+    "video": {
+      "visual_kind": "clip",
+      "visual_source": "pexels:30251443",
+      "unit_len_sec": 9.33,
+      "size_mb": 8759.6,
+      "variants": 12,
+      "encoded_sec": 112.0,
+      "repeats": 1158
+    },
+    "video_id": "y79qaiyMpaU",
+    "category_id": "22",
+    "publish_mode": "api",
+    "privacy": "public",
+    "uploaded_at": "2027-01-02T04:37:49+00:00"
   }
 ]
